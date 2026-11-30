@@ -1,0 +1,8 @@
+# python-basics-
+30/11/2026  and now  22:52
+PROBLEM 1: Even or odd
+ number = int(input("Enter a number: "))
+if_____________:
+     print("Even")
+else:
+     print("Odd")
