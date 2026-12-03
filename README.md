@@ -11,3 +11,12 @@ HOW TO SOLVE THE
 # step 4:  step 2 and 3 repeat until the guess is correct 
 habit here : 1) what is the process(compare and give hints)
 2) what is the output(messeage and the final attempt count)
+solution 
+step 1 Computer picks a random secret number
+import random
+secret_number = random.randint(1, 10)
+Explanation:
+Line 1:import random
+import means bringing a module into our program.
+random is a Python module that helps generate random values.
+We need it because the computer must pick a number without us deciding it
